@@ -4,6 +4,7 @@ const CONSENT_COOKIE = "iotQuizConsent";
 const MANIFEST_URL = "./questions_json/manifest.json";
 const U1_CHAPTER_CATALOG_URL = "./questions_json/u1-chapters.json";
 const U2_CATEGORY_CATALOG_URL = "./questions_json/u2-categories.json";
+const ANNOUNCED_EXAM_LABEL = "115-1";
 const EXAM_115_2 = {
   U1: { file: "115-2-A11.json", title: "科目一｜AIoT 基礎概論" },
   U2: { file: "115-2-A12.json", title: "科目二｜物聯網系統與應用" },
@@ -391,7 +392,7 @@ async function renderHome() {
 
         <!-- 選擇練習模式移到最上方 -->
         <section class="dashboard-section dashboard-section-first">
-          <h2>115-2 公告試題</h2>
+          <h2>${ANNOUNCED_EXAM_LABEL} 公告試題</h2>
           <div class="mode-row">
             ${Object.entries(EXAM_115_2)
               .map(([subject, exam]) => `
@@ -1134,7 +1135,7 @@ async function startExam1152(subject) {
 
     currentQuiz = {
       mode: "115-2",
-      title: `115-2 ${exam.title}`,
+      title: `${ANNOUNCED_EXAM_LABEL} ${exam.title}`,
       questions: questions.map((question) => ({ ...question, selectedOptionIds: [] })),
       currentIndex: 0,
     };
