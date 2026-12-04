@@ -4,6 +4,10 @@ const CONSENT_COOKIE = "iotQuizConsent";
 const MANIFEST_URL = "./questions_json/manifest.json";
 const U1_CHAPTER_CATALOG_URL = "./questions_json/u1-chapters.json";
 const U2_CATEGORY_CATALOG_URL = "./questions_json/u2-categories.json";
+const EXAM_115_2 = {
+  U1: { file: "115-2-A11.json", title: "科目一｜AIoT 基礎概論" },
+  U2: { file: "115-2-A12.json", title: "科目二｜物聯網系統與應用" },
+};
 
 const app = document.querySelector("#app");
 const resetButton = document.querySelector("#reset-progress-btn");
@@ -387,6 +391,20 @@ async function renderHome() {
 
         <!-- 選擇練習模式移到最上方 -->
         <section class="dashboard-section dashboard-section-first">
+          <h2>115-2 公告試題</h2>
+          <div class="mode-row">
+            ${Object.entries(EXAM_115_2)
+              .map(([subject, exam]) => `
+                <article class="card mode-card">
+                  <h3>${escapeHtml(exam.title)}</h3>
+                  <button class="primary" data-exam-subject="${subject}">開始作答（50 題）</button>
+                </article>
+              `)
+              .join("")}
+          </div>
+        </section>
+
+        <section class="dashboard-section">
           <h2>選擇練習模式</h2>
 
           <div class="mode-rows">
@@ -533,7 +551,12 @@ async function renderHome() {
       </section>
     `;
 
-    // 重新綁定三個模式按鈕
+    app.querySelectorAll("[data-exam-subject]").forEach((button) => {
+      button.addEventListener("click", () => {
+        startExam1152(button.dataset.examSubject);
+      });
+    });
+
     app.querySelectorAll("[data-mode]").forEach((button) => {
       button.addEventListener("click", () => {
         renderModeSetup(button.dataset.mode);
@@ -1101,6 +1124,24 @@ function prepareQuestions(questions) {
   }));
 }
 
+async function startExam1152(subject) {
+  await withLoading(async () => {
+    const exam = EXAM_115_2[subject];
+    const questions = await loadQuestionFile(exam.file);
+    if (questions.length !== 50) {
+      throw new Error(`${exam.title}應有 50 題`);
+    }
+
+    currentQuiz = {
+      mode: "115-2",
+      title: `115-2 ${exam.title}`,
+      questions: questions.map((question) => ({ ...question, selectedOptionIds: [] })),
+      currentIndex: 0,
+    };
+    renderQuestion();
+  });
+}
+
 async function startYearQuiz(file, requestedCount = 50) {
   await withLoading(async () => {
     const questions = await loadQuestionFile(file);
@@ -1529,6 +1570,7 @@ function renderQuestion() {
  * ----------------------------------------------------- */
 
 function finishQuiz() {
+  const trackProgress = currentQuiz.mode !== "115-2";
   const results = currentQuiz.questions.map((question) => {
     const isAnswered = question.selectedOptionIds.length > 0;
 
@@ -1542,11 +1584,9 @@ function finishQuiz() {
 
     const isCorrect = selectedIsCorrect(question);
 
-    updateProgress(
-      question.sourceFile,
-      question,
-      isCorrect,
-    );
+    if (trackProgress) {
+      updateProgress(question.sourceFile, question, isCorrect);
+    }
 
     return {
       question,
@@ -1556,7 +1596,7 @@ function finishQuiz() {
   });
 
   // 至少實際回答一題才留下當日練習紀錄；未答題不寫入任何進度。
-  if (results.some((result) => result.isAnswered)) {
+  if (trackProgress && results.some((result) => result.isAnswered)) {
     recordDailyPractice();
   }
 
@@ -1632,11 +1672,13 @@ function renderReview() {
       <p class="note">
         ${
           unansweredCount
-            ? `另有 ${unansweredCount} 題未作答，不計分且未寫入已做、答對或錯題紀錄。`
+            ? `另有 ${unansweredCount} 題未作答，不計分。`
             : ""
         }
         ${
-          currentQuiz.mode === "wrong"
+          currentQuiz.mode === "115-2"
+            ? ""
+            : currentQuiz.mode === "wrong"
             ? `
               可在每題下方勾選要從本機錯題庫移除的題目，
               最後按送出。
@@ -1729,6 +1771,7 @@ function renderReview() {
                     .join("")}
                 </ul>
 
+                ${currentQuiz.mode === "115-2" ? "" : `
                 <section class="answer-explanation" aria-label="本題詳解">
                   <h4>詳解</h4>
                   <p>${escapeHtml(
@@ -1743,6 +1786,7 @@ function renderReview() {
                       : ""
                   }
                 </section>
+                `}
 
                 ${
                   currentQuiz.mode === "wrong" && result.isAnswered
@@ -1810,7 +1854,8 @@ function renderReview() {
         }),
       );
 
-      currentQuiz.questions = prepareQuestions(resetQuestions);
+      currentQuiz.questions =
+        currentQuiz.mode === "115-2" ? resetQuestions : prepareQuestions(resetQuestions);
       currentQuiz.currentIndex = 0;
 
       renderQuestion();

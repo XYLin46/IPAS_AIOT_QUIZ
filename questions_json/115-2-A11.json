@@ -1,0 +1,1358 @@
+{
+  "schemaVersion": 2,
+  "title": "115-2-U1",
+  "subject": "U1",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "某 AIoT 異常偵測模型在訓練資料上準確率極高，但部署到不同批次機台後召回率（Recall）與精確率（Precision）明顯下降。下列何者處理方式能找出原因並改善模型泛化能力？",
+      "options": [
+        {
+          "id": "A",
+          "text": "只回報訓練資料準確率，避免揭露部署後表現",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "持續增加模型超參數，使模型更記住原訓練資料",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "移除驗證集與測試集，將所有資料都用於訓練",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使用另外一組資料獨立驗證，並檢查訓練資料分布差異",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 2,
+      "question": "某公司以單一廠區、單一機型資料訓練預測保養模型，後續套用到不同廠區與不同機型時，特定機型的誤判率偏高。下列何者最能降低演算法偏差風險？",
+      "options": [
+        {
+          "id": "A",
+          "text": "補充具代表性的跨廠區資料，並分群檢驗模型表現",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "刪除所有模型紀錄，使外部無法檢視誤判來源",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "只調高整體準確率門檻，不檢查各機型差異",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "將特定機型排除於評估之外，避免影響平均績效",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 3,
+      "question": "關於機器學習（Machine Learning）在 AIoT 資料分析中的應用範式，下列敘述何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "監督式學習（Supervised Learning）不需依賴標籤資料，適合用於未知故障型態的探索",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "非監督式學習（Unsupervised Learning）常利用資料分群（Clustering）技術，將相似的設備運作資料自動歸類",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "強化學習（Reinforcement Learning）的主要目標是進行靜態影像的瑕疵檢測（Automated Optical Inspection, AOI）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "迴歸（Regression）屬於非監督式學習的一種，主要用於將資料進行離散類別的區分",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 4,
+      "question": "在處理 AIoT 感測器產生的時間序列資料（Time-series Data），如馬達連續震動波形或電流趨勢時，下列何種神經網路模型架構最為合適？",
+      "options": [
+        {
+          "id": "A",
+          "text": "卷積神經網路（CNN）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "循環神經網路（RNN / LSTM）",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "生成對抗網路（GAN）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "隨機森林（Random Forest）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 5,
+      "question": "某城市欲整合交通、環境與能源等多元場域的物聯網數據，建立跨場域的智慧城市決策系統。若以「感知、通訊、智慧處理、安全」四項因素作為系統規劃的檢視架構，下列敘述何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "通訊（Transport）應依據場域特性（如距離、功耗、即時性需求）選擇合適的傳輸技術，而非單一技術適用於所有場域",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "感知（Sensing）應具備即時判斷與趨勢預測能力",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "智慧處理（AI/Process）僅負責將類比訊號轉換為數位訊號，不涉及判斷或預測",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "安全（Security）可完全由通訊端取代，只要資料有加密傳輸即可，無需額外評估場域資安風險",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 6,
+      "question": "在智慧工廠中，為了讓 AI 系統能讀取來自不同廠牌可程式邏輯控制器（Programmable Logic Controller, PLC）的異質數據，通常會透過閘道器（Gateway）將資料轉換為下列何種工業標準通訊架構？",
+      "options": [
+        {
+          "id": "A",
+          "text": "HTTP",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "OPC UA（Open Platform Communications Unified Architecture）",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "BLE（Bluetooth Low Energy）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "USB 3.0",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 7,
+      "question": "某智慧農業場域需在大面積溫室佈署溫濕度監測系統，考量感測器需電池供電且傳輸距離遠（數公里），最適合採用下列何種通訊技術與 AI 架構？",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用 Wi-Fi 傳輸高解析度影像，並在感測器端進行模型訓練",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "使用低功耗廣域網路（Low-Power Wide-Area Network, LPWAN）（如 LoRa）傳輸環境數值，並採「端雲協作（Edge-cloud collaboration）」在雲端進行趨勢分析",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "使用 NFC 進行近場資料讀取，並由人工抄寫數據",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使用 5G 毫米波進行超低延遲控制，不需考量功耗",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 8,
+      "question": "下列哪一種感測器可用於監控居家中的瓦斯漏氣？",
+      "options": [
+        {
+          "id": "A",
+          "text": "壓力感測器",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "光學感測器",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "溫度和濕度感測器",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "氣體感測器",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 9,
+      "question": "下列哪一項物聯網應用，「不」會使用到電子羅盤和加速度感測器？",
+      "options": [
+        {
+          "id": "A",
+          "text": "智慧國防之無人機海巡搜索",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "智慧休憩之登山客戶外個人導航",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "智慧交通之無人車慣性導航",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "智慧家庭之室內燈光控制",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 10,
+      "question": "對於感測器的使用，下列哪一項錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可以使用超音波感測器量測噪音分貝數",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "可以使用電子羅盤偵測無人機的飛行方向",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "可以使用三軸加速度計偵測居家老人是否跌倒",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "可以利用陀螺儀偵測無人機是否傾斜",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 11,
+      "question": "下列哪一種感測器可用於監控智慧城市道路旁垃圾桶的填滿程度以進行垃圾車行進路線的規劃？",
+      "options": [
+        {
+          "id": "A",
+          "text": "壓力感測器",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "超音波感測器",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "GPS 定位系統",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "加速度計",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 12,
+      "question": "某智慧電表定期讀取用電量，並將資料傳送到電力公司的系統，由系統產生用電分析報表。上述「產生用電分析報表」主要屬於哪一層的功能？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感知層",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "網路層",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "應用層",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "管理層",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 13,
+      "question": "某銀行於資訊機房建置物聯網環境監控系統（SCADA），包含機房溫度感測器、通訊閘道器與雲端管理平台，以確保主機設備穩定運作。下列何項最符合物聯網三層架構中網路層的主要責任？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器將機房溫度轉換為電壓訊號或數位數值",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "管理平台依金融監理規範與營運目標，決定是否派遣維修人員檢修空調設備",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "管理平台彙整歷史溫度資料，產生供機房主管閱讀的月報表",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "提供溫度感測器、閘道器與雲端管理平台之間的資料傳輸",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 14,
+      "question": "某城市想要導入智慧路燈系統，降低夜間犯罪率。工程團隊規劃該系統的物聯網三層架構皆於同一本地端系統中實現，以降低上傳雲端可能因網路中斷造成的疑慮。關於此系統的架構，下列敘述何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "該系統不具備完整三層架構，因為應用層必須部署於雲端平台，本地端系統無法實現應用層功能",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "該系統未連接雲端，因此不具備網路層，但本地部署的路燈管理與分析平台仍可實現所需功能",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "該系統全在本地端，無法實現物聯網三層架構，因此，無法實現網路層和應用層功能",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "該系統仍具備完整三層架構：光感測器與攝影機屬感知層、本地區域網路屬網路層、本地伺服器上的路燈管理與分析平台屬應用層",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 15,
+      "question": "在機房能耗管理中，因僅有主機原廠提供的功耗理論值，故於供電迴路加裝電力感測器，而量測資料經機房乙太網路上傳至電力管理平台。關於此系統的三層架構設計，下列敘述何者錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "電力感測器將供電迴路的電壓與電流轉換為數位量測值，屬感知層功能",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "機房乙太網路將各迴路量測資料上傳至平台，屬網路層功能",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "平台比對實測功耗與原廠理論值，研判變壓器容量裕度是否足夠，屬應用層功能",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "因已有原廠功耗理論值，感知層可免除佈建電力感測器，由平台直接以理論值視同實測值進行管理",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 16,
+      "question": "某易肇事路段導入「區間測速」取代傳統的定點測速照相。關於此措施運作原理的敘述，下列何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "區間測速的判斷依據為聲學感測器蒐集之引擎噪音分貝數，與車輛實際行駛速度無關",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "區間測速僅能於白天執行，夜間因光線不足將無法計算車輛通過路段的時間差",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "區間測速系統偵測到超速車輛後，須由執勤員警於現場攔停開立罰單，無法自動化舉發",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "系統利用物聯網技術計算車輛通過路段起點與終點之間的平均車速，能有效遏止駕駛人僅在測速照相機前才減速的投機行為",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 17,
+      "question": "MQTT 通訊協定定義了多種傳輸品質保證層級（QoS Level），下列哪一項層級「不」保證資料會送達目的端？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Level 0",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "Level 1",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "Level 2",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "Level 3",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 18,
+      "question": "某環境監測系統有大量感測器定期回報溫度資料，雲端平台與多個監控程式都需要接收這些資料。若採用 MQTT，下列何者最符合其通訊方式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器直接把資料廣播（Broadcast）給所有監控程式，不需要伺服器",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "感測器將資料發布到主題，由代理者（Broker）轉送給該主題的訂閱者（Subscriber）",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "每個監控程式必須定期輪詢（Polling）每一個感測器，才能取得最新資料",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "感測器只能透過網頁表單上傳資料，訂閱者（Subscriber）再從資料庫查詢",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 19,
+      "question": "關於第五代行動通訊（5G）的技術或特性，下列敘述哪一項錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "5G 的速度比 4G 快",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "適合需要高頻寬和低延遲連接的應用程序",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "可以在同一時間提供更多的用戶使用基地台",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "是一種低功耗、長距離無線通訊技術",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 20,
+      "question": "某市政府要在偏遠地區部署水位感測器，感測器只需每天回傳少量資料，但希望電池可使用多年，且通訊距離要比一般 Wi-Fi 更遠。下列哪一種技術較適合此情境？",
+      "options": [
+        {
+          "id": "A",
+          "text": "HDMI",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "NFC",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "USB",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "LoRaWAN",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 21,
+      "question": "Matter 是應用於智慧家庭之一種物聯網連接標準，此標準「不」支援下列何者技術的連結層協定？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wi-Fi",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "Ethernet",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "Thread",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "LoRa",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 22,
+      "question": "某城市計畫在偏遠山區發展智慧農業應用。感測器每天只需回傳少量資料，且希望電池可使用多年。下列何者最符合 NB-IoT 適合此類應用的原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "因 NB-IoT 屬於 LPWAN 技術，適合低資料量、低功耗與廣域覆蓋的物聯網裝置",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "使用短距離無線連線，適合裝置與手機之間進行低延遲互動",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "以網狀網路方式讓各感測器互相轉送資料，適合場域內大量節點彼此中繼",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "主要透過區域網路存取點連線，適合需要較高資料量且電源穩定的設備",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 23,
+      "question": "關於Wi-Fi SSID 的敘述，下列何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wi-Fi 加密類型",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "無線通訊標準，如 802.11ax",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "表示該基地台的製造商名稱",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "Wi-Fi 基地台識別碼",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 24,
+      "question": "在 OPC UA 資料存取方式中，下列哪一種方法可以訂閱特定事件，被動的接收特定事件發生的通知？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Read / Write Variable",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "Invoke Method",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "Event Notification",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "Data Change Notification",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 25,
+      "question": "關於 MTConnect 資料表示格式與傳輸協定的設計基礎，下列敘述哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "採用二進位專屬編碼，並運行於專屬實體網路",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "採用 XML 為資料表示格式，並以 HTTP 為傳輸協定",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "採用 JPEG 影像格式，並以 FTP 為傳輸協定",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "採用音訊串流格式，並以 RTP 為傳輸協定",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 26,
+      "question": "OPC UA 通訊協定的特點敘述，下列何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "僅限於 Windows 作業系統",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "具備跨平台特性",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "專用於數位家庭自動化",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "僅支援有線連接",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 27,
+      "question": "MTConnect 主要應用於下列何種場景？",
+      "options": [
+        {
+          "id": "A",
+          "text": "智慧家庭中冷氣與冰箱的雲端遠端控制",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "製造業工具機（如 CNC）設備運轉資料的擷取與標準化交換",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "銀行金融交易系統的即時對帳",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "行動裝置間的近距離點對點資料傳輸",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 28,
+      "question": "在工業物聯網（IIoT）中，下列何者為 MQTT 通訊協定的主要用途？",
+      "options": [
+        {
+          "id": "A",
+          "text": "生產線機器手臂路徑規劃程式設計",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "作為設備維護日誌記錄格式",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "即時設備監控和故障預警的訊息交換",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "產品外觀設計與機構設計",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 29,
+      "question": "在 OPC UA 中，「資訊模型（Information Model）」所扮演的主要角色，下列敘述哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "規範實體層的接線方式與電壓準位",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "規範使用者帳號與密碼的長度限制",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "以物件導向方式描述設備資料結構、屬性與語意關係，便於跨廠牌互通整合",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "規定 IP 位址在區域網路的分配方式",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 30,
+      "question": "在使用 MQTT 通訊協定時，如果擔心以下哪些情況發生，需要啟用 QoS（Quality of Service，服務品質）功能？",
+      "options": [
+        {
+          "id": "A",
+          "text": "消息發送速度過慢",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "需要加密消息內容",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "消息可能丟失、重複或需要保證按特定順序到達",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "消息的顏色和格式需要特定設置",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 31,
+      "question": "在 OPC UA Server 中，所有可被存取的節點（Node）皆透過「位址空間（Address Space）」進行組織與管理，每個節點以唯一識別符標示。此唯一識別符下列何者最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "IP 位址（IP Address）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "MAC 位址（MAC Address）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "節點識別符（NodeId）",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "通訊埠號（Port Number）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 32,
+      "question": "在 MTConnect 標準架構中，負責與特定品牌工具機以原生通訊協定溝通，並將擷取資料轉換為 MTConnect 標準格式後送至 Agent 的元件，下列何者最為合適？",
+      "options": [
+        {
+          "id": "A",
+          "text": "轉接器（Adapter）",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "代理器（Agent）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "應用程式（Application）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "資產（Asset）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 33,
+      "question": "提供開發平台，包含作業系統、程式語言的執行環境、資料庫及網頁伺服器，是下列何者雲端服務？",
+      "options": [
+        {
+          "id": "A",
+          "text": "軟體即服務（SaaS）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "平台即服務（PaaS）",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "基礎建設即服務（IaaS）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "資料即服務（DaaS）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 34,
+      "question": "若企業想要讓雲端系統即時接收現場機台的生產資訊，下列哪一種軟體技術最適合？",
+      "options": [
+        {
+          "id": "A",
+          "text": "資料視覺化工具",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "工業中介軟體與 MQTT Broker",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "電子表單系統",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "手動資料上傳程式",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 35,
+      "question": "下列何者「不是」雲端平台在資訊安全方面的主要考量？",
+      "options": [
+        {
+          "id": "A",
+          "text": "身份驗證與存取管理",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "資料傳輸過程使用加密協定（如 TLS / SSL）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "平台提供災害復原計畫",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "軟體工程安全，提供用戶及應用程式最大權限",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 36,
+      "question": "若企業導入智慧聯網平台以集中管理感測器資料，下列何者功能屬於該平台應用層的特性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "自動調整馬達轉矩",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "提供資料視覺化與設備狀態儀表板",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "控制機台冷卻液流量",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "改變感測器取樣頻率",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 37,
+      "question": "關於雲端運算如何協助物聯網優化系統建置的敘述，下列何者錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "提供大量的運算資源",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "雲端運算讓物聯網設備也能支援虛擬化和容器化技術",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "提供安全的資料儲存",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "讓物聯網感測元件不需要擁有較強的運算能力",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 38,
+      "question": "基於安全的考量，將物聯網裝置和一般網路裝置區隔開來是一項可行的方案，下列何項技術無法實現此方案？",
+      "options": [
+        {
+          "id": "A",
+          "text": "虛擬區域網路（VLAN）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "防火牆（Firewall）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "中繼器（Repeater）",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "使用不同網段與不同網路識別碼（SSID）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 39,
+      "question": "在零信任（Zero Trust）架構中，系統在授權使用者或設備存取資源前，應採取哪一項原則？",
+      "options": [
+        {
+          "id": "A",
+          "text": "預設信任內部網路中的所有使用者",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "僅在初次登入時驗證身分",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "驗證每一次存取行為並最小化授權權限",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "僅在防火牆外部實施驗證",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 40,
+      "question": "關於熱電偶（Thermocouple），下列敘述何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "是一種量測電流大小的感測器，量測單位為安培",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "通常由一種金屬導線組成",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "通常由兩條金屬導線組成，一條黏貼於待測物表面，另一條接地",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "通常由兩條不同種類的金屬導線組成，且其中一端需焊接在一起",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 41,
+      "question": "關於感測器相關名詞，下列敘述何者「不」正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "靈敏度（Sensitivity）：感測器測得之電壓訊號與待測物理量之間的比值",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "遲滯現象（Hysteresis）：感測器進行量測時所產生之時間延遲",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "精度（Precision）：感測器對於同一待測物理量重複進行多次量測的誤差",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "準度（Accuracy）：感測器對於待測物理量進行量測，所獲得量測結果與正確值之間的誤差",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 42,
+      "question": "關於感測器的性能與應用，下列敘述何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "若欲量測微小振動，建議選擇靈敏度較低的加速規",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "熱電偶的線徑會影響其溫度量測範圍",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "渦電流位移計為接觸式位移計的一種",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "加速規本體的重量只要比待測物輕，即可避免質量效應影響量測結果",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 43,
+      "question": "利用電壓感測器與電流感測器得知某電動機輸入 1kW 功率，其中有 200W 的損失，則該電機的效率下列何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "90%",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "87%",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "85%",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "80%",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 44,
+      "question": "下列哪一個感測器硬體單元為負責偵測環境，將蒐集到的資料（例如溫度、溼度、光度、壓力、二氧化碳濃度等）以類比訊號輸出？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測單元",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "數據處理單元",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "數據收發單元",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "電源管理單元",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 45,
+      "question": "關於壓力感測之相關敘述，下列何者錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "壓力的定義為單位面積承受之力",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "荷重元（Load Cell）只可量測拉伸力",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "應變規為力感測器中常見的主要元件",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "帕（Pa），是一種壓力單位",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 46,
+      "question": "目前最常見的網路堆疊架構 OSI（Open System Interconnection）模型，是將網際網路區分成幾個層級？",
+      "options": [
+        {
+          "id": "A",
+          "text": "3 層",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "4 層",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "5 層",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "7 層",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 47,
+      "question": "通訊的種類若依收發兩端間時序（Timing）同步的方式則可區分為何種通訊？",
+      "options": [
+        {
+          "id": "A",
+          "text": "串列及並列",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "同步及非同步",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "單工、半雙工以及全雙工",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "有線通訊及無線通訊",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 48,
+      "question": "請問下列何者不是 I2C 的特性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "相對於 SPI，I2C 接腳數較少",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "易受線長影響，導致訊號品質不佳",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "可以有效減少重量及電源的消耗",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "是一種非同步（Asynchronous）的傳輸協定",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 49,
+      "question": "關於類比（Analog）訊號與數位（Digital）訊號之敘述，下列何者正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "心跳聲是一種類比訊號",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "類比訊號為不連續訊號",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "數位訊號為連續訊號",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "數位訊號無法轉換成類比訊號",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 50,
+      "question": "電源雜訊濾波器的裝設，下列敘述何者錯誤？",
+      "options": [
+        {
+          "id": "A",
+          "text": "需要雜訊濾波器與不需要雜訊濾波器的導線應分開",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "雜訊濾波器應裝設在電力線進入儀器外殼處",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "接地線與雜訊濾波器距離應越遠越好",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "雜訊濾波器應裝在金屬表面上，以使金屬表面連接至儀器的地線上",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    }
+  ]
+}

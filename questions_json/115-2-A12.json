@@ -1,0 +1,1358 @@
+{
+  "schemaVersion": 2,
+  "title": "115-2-U2",
+  "subject": "U2",
+  "questionCount": 50,
+  "questions": [
+    {
+      "id": 1,
+      "question": "某工廠需要保存設備最近三年的溫度、振動、告警及維修紀錄，以供歷史趨勢查詢與稽核。此需求主要應由下列哪一項負責？",
+      "options": [
+        {
+          "id": "A",
+          "text": "中介軟體",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "資料庫",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "作業系統",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "網站伺服器",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 2,
+      "question": "零售業者規劃以無線射頻辨識（Radio Frequency Identification, RFID）進行即時盤點，系統須避免同一標籤在短時間內被重複讀取，並將有效盤點事件提供庫存系統使用。下列哪一種架構最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "RFID 讀取器直接更新企業資源規劃系統中的庫存數量",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "RFID 讀取器經邊緣節點（Edge Node）去重複後，將有效事件送至訊息服務，再由庫存服務處理",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "RFID 讀取器將資料顯示於門市螢幕，由店員確認後逐筆輸入庫存系統",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "RFID 讀取器將所有原始訊號存入分析平台，由報表程式每日重新計算庫存",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 3,
+      "question": "智慧溫室灌溉系統中，控制單元依據事先設定的規則（如「土壤濕度低於 30% 時開啟電磁閥」）判斷並下達開啟電磁閥的控制指令。請問「依規則判斷並下達控制指令」的功能，最適合對應物聯網系統元件中的下列哪一項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sensor Device",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "Control Gateway",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "Web Service",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "Database",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 4,
+      "question": "近年歐洲各國夏季陸續出現極端高溫，冷氣用電急遽攀升，電力公司為掌握尖峰負載，於各用戶端佈建智慧電表（Smart Meter）即時回報用電資訊。智慧電表內直接連接電流互感器（Current Transformer, CT）、週期性產生用電讀值的元件，在物聯網系統三層架構中最符合下列哪一項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感知層",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "網路層",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "應用層",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "分析層",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 5,
+      "question": "某個智慧建築應用的溫濕度與人流感測器，在建築物內以 Thread 短距傳輸，若要把資料上傳雲端，將需要透過哪個元件將 Thread 傳送的資料轉送到網際網路？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器節點",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "閘道器",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "雲端資料庫",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使用者手機 App",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 6,
+      "question": "為預防冬季浴室洗澡時因通風不良發生一氧化碳（Carbon Monoxide, CO）中毒，某住戶安裝居家安全系統，包含浴室一氧化碳感測器、通訊閘道器、雲端平台與家人使用的手機 App。其中「當偵測濃度異常時，於手機顯示警示畫面並發出告警通知」的功能，屬於物聯網三層架構中的哪一項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感知層",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "網路層",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "應用層",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "分析層",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 7,
+      "question": "某電動自行車品牌大廠提供給顧客的車載儀表板、手機 App、網站及智慧手錶等多個前端系統，皆需存取後端的騎乘與車輛狀態資料。為避免各前端以不一致的方式各自存取資料，下列何種設計最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "以 Web Service 提供一致且受控的資料存取介面，供各前端共同使用",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "讓每個前端系統直接連線資料庫，並自行修改資料表格",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "將資料處理邏輯分散寫入車上的每一個感測器中",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "要求每個前端系統各自建立一份獨立的車輛與騎乘紀錄",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 8,
+      "question": "電動機車中，使用許多物聯網的技術，「不」包含下列哪一項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "裝置三軸加速度感測器和溫度感測器，以便即時監測車輛的狀態",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "利用無線傳輸技術，將機車的狀態傳輸到駕駛的手機中",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "以租用電池的方式，維持機車的電力",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "根據電力公司的動態電價，自動在非高峰時段將電池充滿",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 9,
+      "question": "智慧能源管理系統控制多棟建築的空調與儲能設備。即使雲端區域故障或對外網路中斷，各建築仍須維持基本控制，復原後再同步資料。下列哪一種架構最能兼顧可用性、一致性及系統擴充性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "建築邊緣控制器支援離線自治（Edge Autonomy），雲端採多區域服務與資料複寫，復原後依版本及時間戳記同步",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "所有建築設備直接連線單一雲端控制服務，禁止邊緣端保存控制規則",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "每棟建築完全獨立運作，且不設置中央資料平台或跨建築分析功能",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "將控制邏輯集中於主資料庫的觸發程序，並由各設備定期查詢是否有新命令",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 10,
+      "question": "物聯網應用中，「前端應用」與「後端服務」關係密切但職責不同。若以一套「共享單車系統」為例，下列哪一項最精確地描述了兩者的差異與架構分工？",
+      "options": [
+        {
+          "id": "A",
+          "text": "後端服務處理如計費規則、車輛派發等核心邏輯；前端應用則是提供給消費者操作租還車的手機介面",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "後端服務負責驅動電子鎖開啟；前端應用負責接收車輛的 GPS 定位訊號",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "後端服務是指 4G/5G 通訊協定；前端應用專指存放所有會員資料庫的伺服器硬體",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "後端服務是安裝在單車上的實體控制晶片；前端應用是負責加密傳輸的資安模組",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 11,
+      "question": "某智慧農業物聯網系統採用LoRa 回傳感測器的土壤濕度資料，近期部分感測器資料傳輸距離明顯縮短，但設備仍可正常運作，下列哪一項是最可能造成此現象的原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器Flash 容量不足",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "無線訊號強度降低",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "CPU 時脈過高",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "雲端資料庫容量不足",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 12,
+      "question": "某智慧工廠建置之 Thread 網狀網路（Mesh Network）節點頻繁發生封包遺失（Packet Loss）現象，網管人員檢查後發現現場存在嚴重的 Wi-Fi 2.4 GHz 頻段電磁干擾，為了改善無線信號碰撞與雜訊問題，下列哪一項是最適切的調整措施？",
+      "options": [
+        {
+          "id": "A",
+          "text": "將 Wi-Fi 無線基地台與Thread 節點的信號發射功率都調至最大值",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "調整 Wi-Fi 的頻道（Channel）配置，避開與 Thread 目前使用的 IEEE 802.15.4 頻道重疊",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "將所有 Thread 節點全部強制設定為邊緣路由器（Border Router）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "直接關閉 Thread 網路媒體存取控制（MAC）層確認應答（ACK）機制",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 13,
+      "question": "某河川監測站使用 5G 行動網路傳輸高畫質監控影像，但遇到暴雨天時，影像常出現馬賽克或連線不穩。網管人員診斷為因雨衰（Rain Attenuation）導致的無線信號品質（Signal Quality）退化。為了改善影像品質，下列哪一項是最適切的調整措施？",
+      "options": [
+        {
+          "id": "A",
+          "text": "將鏡頭焦距調至最大",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "關閉基地台防火牆",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "動態調整編碼率，調降視訊位元率（Bitrate）",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "減少後端資料庫伺服器的數量",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 14,
+      "question": "在智慧電網（Smart Grid）物聯網應用中，若集中器（Concentrator）的網路模組突然發生信號碰撞（Collision）頻率激增的現象，下列哪一個是最可能的原因？",
+      "options": [
+        {
+          "id": "A",
+          "text": "電網中的電壓過低",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "資料庫中的欄位設定錯誤",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "同一通道內有過多裝置在同一時間發送射頻信號",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "變壓器發生實體爆炸",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 15,
+      "question": "工廠告警平台偶爾出現「設備復原」事件早於「設備故障」事件顯示的情況。檢查後發現各閘道器的系統時間相差數十秒，且資料經不同網路路徑傳送。下列哪一種處理方式最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用統一的時間同步機制，並依事件時間戳記與序號進行排序",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "增加資料庫容量，使所有事件可以保存更長時間",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "增加無線訊號發射功率，避免事件於傳輸時遺失",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "將所有告警事件改成每日批次產生，以確保完整性",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 16,
+      "question": "某智慧電表系統設定社區內 500 顆電表，在每天午夜 12：00 整「準時」透過同一個無線頻道將當日數據傳送至閘道器。實際上線後，發現每天 12：00 都會發生嚴重的數據遺失，且隨機延遲幾分鐘後，部分電表才能成功補傳。此現象最核心的故障判斷與最佳排除方法為下列哪一項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "屬於 System-bottleneck，應升級後端伺服器的資料庫硬碟寫入速度",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "屬於高併發，應在韌體中加入隨機延遲發送（Random Backoff）機制",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "屬於 Signal Quality 問題，應在電表周圍加裝金屬屏蔽罩隔離干擾",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "屬於 Bandwidth-level，應要求電信商提高有線網路的實體頻寬",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 17,
+      "question": "當 UHF RFID 讀取器無法檢測到特定標籤時，應優先檢查下列何項？",
+      "options": [
+        {
+          "id": "A",
+          "text": "標籤的資料內容是否加密",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "標籤的頻率是否與讀取器匹配",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "標籤的天線是否過載",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "讀取器的時間同步是否正確",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 18,
+      "question": "智慧家庭中，某設備做完OTA 後，需要多次重啟才能正常運行，應如何排查？",
+      "options": [
+        {
+          "id": "A",
+          "text": "檢查設備的啟動功率是否足夠",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "確認設備是否使用最新加密協議",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "測試路由器的訊號干擾情況",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "將設備的韌體版本回退至較舊版本",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 19,
+      "question": "邊緣運算設備執行影像辨識後，推論時間由原本的 100 毫秒增加至 1.5 秒。監控顯示其處理器使用率長時間接近 100%，網路與儲存設備則無明顯異常。下列哪一種改善方式最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "增加雲端資料庫的讀取副本",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "提高攝影機影像解析度，以增加辨識特徵",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "採用輕量化模型、硬體加速或降低影像處理頻率",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "增加邊緣設備的訊息保留時間，以等待推論完成",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 20,
+      "question": "某智慧溫室系統使用圖像識別技術進行作物病蟲害監測，近期因溫室換裝新型燈，導致鏡頭擷取的影像出現嚴重色偏與條紋干擾，使得演算法的辨識準確率大幅下降。這屬於下列哪一個層級的物聯網故障？",
+      "options": [
+        {
+          "id": "A",
+          "text": "儲存層級故障",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "資料準確度與影像處理故障",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "攝影機驅動程式運算錯誤",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "網路頻寬層級阻塞",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 21,
+      "question": "某智慧醫療手環使用藍牙將生理數據同步至手機，但未啟用任何加密。駭客（Hacker）在附近利用封包分析軟體獲取了該病患的真實心率與血氧數據。此種攻擊主要威脅了下列哪一項物聯網資安要素？",
+      "options": [
+        {
+          "id": "A",
+          "text": "可用性（Availability）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "機密性（Confidentiality）",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "完整性（Integrity）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "不可否認性（Non-repudiation）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 22,
+      "question": "智慧物聯網在資料傳輸上必須保證完整性，避免被竄改，請問下列哪一項「無法」被用來驗證或保證資料傳輸的完整性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "對稱 / 非對稱加密",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "Checksum",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "數位簽章 Digital Signature",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "Hash 雜湊算法",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 23,
+      "question": "關於物聯網資訊安全的特性，下列哪一項是指確保只有獲得授權的人員或裝置，才能存取特定的敏感物聯網數據？",
+      "options": [
+        {
+          "id": "A",
+          "text": "機密性（Confidentiality）",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "完整性（Integrity）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "可用性（Availability）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "雪崩效應（Avalanche Effect）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 24,
+      "question": "某工廠建置之 Modbus / TCP 閘道器遭受網路駭客（Hacker）發動緩衝區溢位（Buffer Overflow）攻擊，導致其通訊行程當機並自動重新啟動，期間工廠的即時監控畫面完全中斷。下列哪一項是此事件對工業物聯網造成的最直接衝擊？",
+      "options": [
+        {
+          "id": "A",
+          "text": "遺失了原廠的數位簽章",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "導致對稱加密金鑰洩漏",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "使得感測器實體腳位無法正常運作",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "造成系統可用性（Availability）暫時喪失",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 25,
+      "question": "駭客入侵某智慧農業監測站的 LoRaWAN 閘道器後，惡意修改了上傳至雲端平台的溫濕度數據，導致雲端平台接收到錯誤的異常高溫數據而啟動了灑水系統。此資安攻擊主要破壞了下列哪一項物聯網數據核心特性？",
+      "options": [
+        {
+          "id": "A",
+          "text": "數據可用性（Availability）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "數據不可預測性",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "資料庫實體硬碟防震性",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "數據完整性（Integrity）",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 26,
+      "question": "在設計一個使用I²C 總線的複雜物聯網設備時，為了支援多個不同速率的從（Slave）設備並最大化通訊穩定性，下列哪一種方法是最佳選擇？",
+      "options": [
+        {
+          "id": "A",
+          "text": "將所有從設備的時脈速度統一設置為最低支援速率",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "為每個從設備設計獨立的上拉電阻以匹配其速率需求",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "在I²C 總線上添加多工器（Multiplexer）以分離高速和低速設備",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "提高上拉電阻阻值，使所有從設備皆能以最高速率通訊",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 27,
+      "question": "在設計物聯網設備的硬體時，使用 SPI 進行多從設備通訊時，為了提高通訊穩定性並避免訊號干擾，應採用下列哪種設計方法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "為所有從設備共用一條片選訊號（CS / SS）以減少引腳數量",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "提高 SPI 時脈頻率以縮短數據傳輸時間",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "在 SPI 數據線（MOSI / MISO）和時脈線（SCLK）添加電容以穩定訊號",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使用終端電阻（Termination Resistor）匹配 SPI 訊號線阻抗",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 28,
+      "question": "在設計物聯網設備時，使用 UART 進行資料傳輸時，為了提高資料傳輸的可靠性並避免資料丟失，應採用下列哪一種設計方法？",
+      "options": [
+        {
+          "id": "A",
+          "text": "增加停止位的數量以延長每個數據包的間隔時間",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "將通訊波特率設置為設備支援的最高值以提高傳輸效率",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "使用硬體流控制（Hardware Flow Control）結合緩衝區管理",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "禁用奇偶檢測（Parity Check）以減少數據包的冗餘",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 29,
+      "question": "某個物聯網感測裝置需盡可能省電、減少傳輸量，並且要能在收到主機端通知後採取行動，下列哪一種通訊協定最適合此需求？",
+      "options": [
+        {
+          "id": "A",
+          "text": "MQTT",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "HTTP",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "Telnet",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "DNS",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 30,
+      "question": "某個工廠內有一顆振動感測器透過 MQTT 發布資料，多台不同用途的主機（分別做 AI 判讀、資料保存、儀表板顯示等）同時訂閱該感測器發布資料的主題（Topic）。關於此發布/訂閱（Publish/Subscribe）架構的運作，下列敘述哪一項正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器只需發布一次，多台不同用途的主機都能收到同一份資料、各自處理",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "每台主機仍須各自逐一向感測器發出請求，由感測器分別回應，才能取得資料",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "隨著訂閱主機數量增加，感測器端的傳輸負擔也會隨之加重",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "每新增一台訂閱主機，就必須修改感測器端程式並重新指定其發送對象",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 31,
+      "question": "某設計需要在同一個微控制器上連接多個低速環境感測器，並希望使用較少的訊號線，且每個裝置可透過位址識別。下列哪一種介面較符合此需求？",
+      "options": [
+        {
+          "id": "A",
+          "text": "PWM",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "HDMI",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "I2C",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "類比輸出",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 32,
+      "question": "某智慧溫室系統包含溫濕度感測器、風扇、微控制器與閘道器。系統會讀取環境資料，依條件啟動風扇，並將資料送到雲端平台。下列哪一項角色說明最正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器負責執行雲端分析，致動器負責蒐集環境資料",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "微控制器負責讀取感測器資料並控制致動器，閘道器負責協助資料連線或轉送",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "閘道器只能控制風扇，不能處理資料傳輸",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "致動器主要負責將資料上傳到雲端平台",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 33,
+      "question": "某個物聯網電子看板裝置需在彩色顯示模組（TFT LCD）上輪播多張彩色圖片，並且透過快速的切換來形成動畫效果。考量傳輸速度，這類模組通常會採用何種通訊介面？",
+      "options": [
+        {
+          "id": "A",
+          "text": "SPI",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "I²C",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "UART",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "RS-232",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 34,
+      "question": "微控制器（MCU）可透過脈波寬度調變（Pulse Width Modulation, PWM）訊號，經驅動電路控制馬達的轉速。關於其控制原理的敘述，下列哪一項正確？",
+      "options": [
+        {
+          "id": "A",
+          "text": "藉由改變方波訊號的工作週期（Duty Cycle），調整輸出的平均電壓，進而控制轉速",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "藉由讓數位腳位輸出連續可變的電壓（例如從 5V 平順調降到 1V）來控制",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "藉由改變傳輸資料封包的長度來控制轉速",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "數位腳位無法產生 PWM，必須外接 I²C 介面轉換後才能驅動馬達",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 35,
+      "question": "某土壤濕度感測器輸出 0 至 3.3V 的連續電壓，微控制器需要將此電壓轉換成數位數值後再進行判斷。下列哪一種硬體功能最適合用來讀取此訊號？",
+      "options": [
+        {
+          "id": "A",
+          "text": "PWM",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "UART",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "GPIO 輸出",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "ADC",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 36,
+      "question": "某個物聯網警示裝置在偵測到異常時，需播放一段警示音效給現場人員。若要讓微控制器驅動喇叭來發出警示音效，可透過下列哪一個元件實現？",
+      "options": [
+        {
+          "id": "A",
+          "text": "數位類比轉換器（DAC）",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "類比數位轉換器（ADC）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "上拉電阻（Pull-up Resistor）",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "邏輯閘（Logic Gate）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 37,
+      "question": "某物聯網節點需要控制直流馬達轉速。微控制器的輸出腳位只能輸出高電位或低電位，但設計者希望透過改變控制訊號，讓馬達平均輸入功率產生變化。下列哪一項做法最適合？",
+      "options": [
+        {
+          "id": "A",
+          "text": "使用 PWM 訊號，調整高電位在週期中所占的比例來改變平均輸出",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "使用 ADC 讀取馬達端電壓，直接讓 ADC 輸出不同轉速",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "使用 I2C 位址改變馬達線圈的電阻值",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使用 UART 傳送文字命令，直接取代馬達驅動電路",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 38,
+      "question": "關於物聯網環境中，感測節點至邊緣閘道器（Edge Gateway）的輕量級資料傳輸架構，針對低頻寬與不穩定網路環境，若想讓封包越小越好，下列哪一項組合最為適當？",
+      "options": [
+        {
+          "id": "A",
+          "text": "採用 HTTP 搭配 XML 進行傳輸",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "採用 MQTT 搭配 JSON 進行傳輸",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "採用 FTP 搭配 CSV 進行傳輸",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "採用 CoAP 搭配 PDF 進行傳輸",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 39,
+      "question": "針對跨國製造企業進行雲端服務平台評估時，若企業需要處理大量連續的時序資料（Time-series Data），並因應法規要求將機敏資料保留於本地端，同時須維持全球據點的統一模型佈署。針對此混合雲架構規劃，下列決策方案哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "全面採用基礎設施即服務（IaaS），將所有邊緣運算節點直接映射至公有雲虛擬機，以降低硬體維護成本",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "於本地端建置關聯式資料庫儲存所有資料，並僅將報表結果傳送至軟體即服務（SaaS）平台",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "導入平台即服務（PaaS）的無伺服器（Serverless）架構於公有雲端處理所有時序資料，捨棄本地端運算節點",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "於本地端部署邊緣運算節點進行時序資料預處理與脫敏，再將數據傳送至公有雲進行機器學習模型訓練",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 40,
+      "question": "在建置物聯網數據採集與可視化系統時，工程團隊發現儀表板的即時圖表渲染出現嚴重延遲現象。考量現場資料寫入頻率高達每秒上千筆，下列系統架構優化策略，哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "提高感測器數據寫入頻率，強制儀表板應用程式進行同步更新以確保資料一致性",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "在資料庫與可視化前端之間引入緩衝（Buffer）機制與時間窗口（Time Window）降採樣聚合處理",
+          "isCorrect": true
+        },
+        {
+          "id": "C",
+          "text": "將時序資料（Time-series Data）轉存為結構化查詢語言（SQL）資料庫的靜態關聯資料表",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "降低前端應用程式的記憶體配置上限，以強制瀏覽器頻繁回收資源避免卡頓",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 41,
+      "question": "某工廠內設備來自不同廠商，資料名稱、型態與通訊方式不一致。系統規劃以 OPC UA 進行整合。採用 OPC UA 的主要效益，下列哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "以統一的資訊模型與服務介面存取不同設備資料",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "將所有設備控制程式自動轉換成相同的 PLC 程式語言",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "將所有感測器資料壓縮成完全相同的檔案大小",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使不同廠商設備不需網路即可直接交換雲端資料",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 42,
+      "question": "智慧家庭系統中，若使用者希望透過手機 App 訂閱特定的「瓦斯外洩警報」，當警報發生時，雲端平台能自動將訊息轉發給所有關注該警報的用戶。此種訊息分發架構最符合下列哪一種通訊模式？",
+      "options": [
+        {
+          "id": "A",
+          "text": "Push / Pull",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "Exclusive Pair",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "Request / Response",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "Publish / Subscribe",
+          "isCorrect": true
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 43,
+      "question": "某智慧建築平台須長期保存攝影機擷取的影像檔案，影像平時很少查詢，但須保留供事件稽核。下列哪一種雲端儲存方式「最」為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "記憶體快取服務（In-memory Cache）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "訊息佇列服務（Message Queue）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "物件儲存服務（Object Storage）",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "區塊鏈服務（Block Chain）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 44,
+      "question": "在評估雲端數據收集的架構時，工程師欲比較 REST-based 與 WebSocket-based API。若系統需求是「全區 10 萬個智慧水表每天一次向雲端發出寫入請求」，從伺服器資源管理與適用性來看，下列選擇何者最為合理？",
+      "options": [
+        {
+          "id": "A",
+          "text": "採用 RESTful API，因為一天僅需寫入一次，使用無狀態（Stateless）連線可大幅節省伺服器常駐資源",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "採用 WebSocket，因其能夠長時間保持連線，隨時準備發送命令",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "採用 WebSocket，因為水表數量龐大，全雙工通訊能提升資料交換的加密層級",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "採用 RESTful API，因為其 Publish / Subscribe 特性非常適合大規模的廣播控制",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 45,
+      "question": "跨國物流平台要求主要雲端區域故障時，設備仍可持續上傳資料，服務須於十分鐘內恢復，且最多只能遺失一分鐘資料。下列哪一種平台設計最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "在單一區域提高虛擬機規格，並每日備份一次資料庫",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "主要區域故障時停止設備上傳，待人工建置新環境後再恢復",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "建置跨區域訊息接收與資料複寫，裝置支援備援端點及本地暫存補傳",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "每月將資料完整匯出至另一區域，故障時改由備份檔案提供服務",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 46,
+      "question": "物聯網資料交換格式直接影響雲端環境數據收集的效率。若某系統原本使用 JSON 傳遞微型感測器資料至雲端平台，但工程團隊發現 JSON 的純文字解析與字串比對耗費了過多的網路頻寬。在維持「結構化資料交換」的前提下，下列哪一種技術轉型策略能帶來最顯著的優化？",
+      "options": [
+        {
+          "id": "A",
+          "text": "改採 Web Service 中常見的 SOAP 與 XML 格式，藉此提升資料交換的可靠性與傳輸速度",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "維持使用 JSON，但改用 Exclusive Pair 通訊模式傳輸，這樣可跳過設備端的字串解析程序",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "將資料轉換為二進制序列化格式（如 Protocol Buffers、CBOR 或 MessagePack），大幅縮減資料體積",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "直接在封包 Payload 中填寫資料庫的 SQL 寫入指令（如 INSERT），讓雲端直接執行以降低雙邊的解析成本",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 47,
+      "question": "在佈建廣大農田的物聯網系統時，數萬個埋於土中的電池供電感測器長時間處於深度休眠狀態以省電，僅在偵測到極端濕度時才會短暫喚醒。針對此硬體設計限制，系統規劃應採用哪一種數據收集模式最為合適？",
+      "options": [
+        {
+          "id": "A",
+          "text": "感測器喚醒後，主動發起 Push 模式將數據上傳",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "雲端平台定時對感測器發起 Pull 請求",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "建立雲端與所有感測器的 Exclusive Pair 長連線",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "雲端使用 Publish / Subscribe 模式，定期發布「上傳指令」主題",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 48,
+      "question": "參考工業 4.0 參考架構模型（RAMI 4.0）與普渡企業參考架構（Purdue Enterprise Reference Architecture, PERA），在智慧工廠的系統整合層次中，負責承上啟下，將企業資源規劃（Enterprise Resource Planning, ERP）的生產工單轉換為現場設備控制指令的系統，下列哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "資料擷取與監視系統（Supervisory Control and Data Acquisition, SCADA）",
+          "isCorrect": false
+        },
+        {
+          "id": "B",
+          "text": "產品生命週期管理（Product Lifecycle Management , PLM）",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "製造執行系統（Manufacturing Execution System , MES）",
+          "isCorrect": true
+        },
+        {
+          "id": "D",
+          "text": "分散式控制系統（Distributed Control System , DCS）",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 49,
+      "question": "某智慧工廠欲導入結合機器視覺與機械手臂的自動化瑕疵檢測系統。為優化流程並控制建置成本，同時確保產線能快速適應未知瑕疵型態，下列系統架構與演算法規劃方案，哪一項最為適切？",
+      "options": [
+        {
+          "id": "A",
+          "text": "於邊緣運算（Edge Computing）節點部署深度學習（Deep Learning）模型進行即時檢測，並將低信心度的影像回傳雲端進行模型重新訓練",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "將所有高解析度影像原始資料即時串流至雲端服務平台（Cloud Service Platform）進行檢測，以最小化邊緣端硬體採購成本",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "採用基於規則（Rule-based）的傳統影像處理演算法於可程式化邏輯控制器（PLC）中執行，以完全取代圖形處理器（GPU）的需求",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "使機械手臂與視覺感測系統採取獨立控制迴路，視覺辨識結果以每日批次處理（Batch Processing）方式更新至手臂控制器",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    },
+    {
+      "id": 50,
+      "question": "電力公司對尖峰時段用電採較高費率計價。某工廠於各設備迴路裝設智慧電表，監測發現多部非關鍵設備（如空壓機、抽風設備）經常於尖峰時段同時啟動，推高整體用電量。當該工廠決定升級為智慧工廠，下列何種導入後新增的功能，最能配合智慧電表直接降低尖峰用電成本？",
+      "options": [
+        {
+          "id": "A",
+          "text": "能源管理系統依智慧電表回報的即時負載，自動排程並錯開非關鍵設備的啟動時段",
+          "isCorrect": true
+        },
+        {
+          "id": "B",
+          "text": "產線導入自動光學檢測（Automated Optical Inspection, AOI）進行產品外觀瑕疵檢測",
+          "isCorrect": false
+        },
+        {
+          "id": "C",
+          "text": "導入無人搬運車（Automated Guided Vehicle, AGV）進行廠內物料搬運",
+          "isCorrect": false
+        },
+        {
+          "id": "D",
+          "text": "於廠區設置電子看板，即時顯示各產線的生產進度",
+          "isCorrect": false
+        }
+      ],
+      "correctAnswerCount": 1
+    }
+  ]
+}
